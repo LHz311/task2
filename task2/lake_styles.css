@@ -1,0 +1,153 @@
+﻿@font-face {
+       font-family: myfont;
+      src: url(cac_champagne.woff);
+}
+
+@font-face {
+   font-family: myfont1;
+   src: url(cac_champagne.ttf);
+}
+
+body {
+    background-color: rgb(245, 217, 217);
+    margin: 0  200px ;
+}
+#photo img {
+    float: left;
+    margin: 0 40px 10px 0;
+}
+
+header img {
+    width: 100%;
+    height: 100px;
+    margin: 0;
+    padding: 0;
+}
+
+h1.welcome-title {
+    color:rgb(115, 66, 66);
+    background-color:rgb(245, 217, 217);
+    font-family: myfont;
+    font-size: 3em;
+    text-align: center;
+    width:100%;
+    margin: 0;
+}
+
+header nav ul
+{
+    height: 40px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style-type: none;
+    background-color:rgb(5, 5, 5);
+    padding: 0;
+    margin: 0;
+    
+}
+header nav ul li a
+{
+    color:aliceblue;
+    text-decoration: none;
+}
+header nav ul li a:hover
+{
+    background-color:rgb(245, 217, 217);
+}
+
+#text {
+    background-color: rgb(245, 217, 217);
+    color: #835353;
+    padding: 15px;
+    margin: 0;
+}
+
+#text p {
+   margin-bottom: 15px;
+   line-height: 1.5;
+}
+
+#label {
+    display: flex;
+    margin: 10px 0;
+}
+
+#label aside {
+    flex: 1;
+    padding: 10px;
+}
+
+#label aside:first-child {
+    background-color: #a4e8e961;
+    color: #333;
+    margin-right: 10px;
+}
+
+#label aside:last-child {
+    background-color: #e8afdb8c;
+    color: #333;
+}
+
+#label aside h1 {
+    font-family: myfont1;
+    font-size: 1.5em;
+    margin-top: 0;
+}
+
+#label aside ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+#link {
+    display: flex;
+    justify-content: flex-start;
+    background-color: #f0bda97f;
+    color: #333;
+    padding: 10px;
+}
+
+#link nav {
+    margin-right: 20px;
+}
+
+#link nav h2 {
+    font-family:myfont1;
+    font-size: 1.8em;
+    margin-top: 0;
+}
+
+#link nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+#link nav ul li a {
+    color: #333;
+   text-decoration: none;
+    display: block;                                                                                               
+    margin-bottom: 5px;
+}                                   
+
+#link nav ul li a:hover {                 
+ color: #fff;
+    text-decoration: underline;              
+}
+
+#link blockquote {
+    flex: 1;
+   font-family: myfont;
+    font-size: 2.0em;
+    color: #ac1bd4d0;
+    margin: 0;
+    padding: 10px;
+}
+
+footer {
+    background-color: black;
+    color: #ccc;
+    text-align: center;
+
+    font-size: 0.9em;
+}
